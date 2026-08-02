@@ -1,0 +1,2 @@
+"ComputerName","TpmPresent","TpmReady","TpmState","SecureBootEnabled","SecureBootState","BitLockerProtectionStatus","BitLockerVolumeStatus","BitLockerEncryptionMethod","BitLockerEncryptionPercentage","BitLockerState","OverallState","CollectedAt"
+"LAB-WIN-001","True","True","Ready","True","Ready","Off","FullyEncrypted","XtsAes128","100","ActionRequired","ActionRequired","02.08.2026 12:30:29"
